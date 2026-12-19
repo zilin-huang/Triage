@@ -28,12 +28,13 @@
       <nav id="site-nav" aria-label="Main navigation">
         <a href="#overview">Overview</a><a href="#method">Method</a><a href="#results">Results</a><a href="#video">Video</a><a href="#citation">Citation</a>
       </nav>
-      <a class="nav-paper" href="#citation" data-paper-link>Read paper <span aria-hidden="true">↗</span></a>
+      <a class="nav-paper" href="https://arxiv.org/abs/2611.33772" target="_blank" rel="noopener" data-paper-link>Read paper <span aria-hidden="true">↗</span></a>
     </div>
   </header>
 
   <main id="main">
     <section class="hero container" id="top" aria-labelledby="paper-title">
+      <p class="eyebrow">ICLR 2027</p>
       <h1 id="paper-title">Triage <em>before</em> fine-tuning</h1>
       <p class="subtitle">Feasibility-Gated Selection and Monitored Adaptation of Embodied Foundation Models for a Fixed Physical Platform</p>
       <div class="authors" aria-label="Authors">
@@ -48,7 +49,7 @@
       <p class="affiliations"><span class="affiliation-item"><img class="affiliation-logo affiliation-logo-uw" src="assets/logos/uw-madison.png" width="18" height="28" alt="" aria-hidden="true"><span>University of Wisconsin–Madison</span></span></p>
       <p class="correspondence"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="correspondence-icon" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><span>Corresponding author</span></p>
       <div class="resource-links">
-        <a class="button primary" href="#" aria-disabled="true" data-paper-link><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></svg>Paper (arXiv, coming soon)</a>
+        <a class="button primary" href="https://arxiv.org/abs/2611.33772" target="_blank" rel="noopener" data-paper-link><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></svg>Paper (arXiv)</a>
         <a class="button" href="https://github.com/zilin-huang/Triage" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 16"/></svg>Code</a>
         <a class="button" href="https://github.com/zilin-huang/Triage/tree/main/data" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zm0 0v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg>Data</a>
         <a class="button text-button" href="#video"><span class="play-symbol" aria-hidden="true">▶</span>Watch video</a>
@@ -128,11 +129,13 @@
 
     <section class="section container abstract-section" aria-labelledby="abstract-title"><div class="section-intro"><p class="eyebrow">IN THE AUTHORS’ WORDS</p><h2 id="abstract-title">Abstract</h2></div><div class="abstract-copy"><p>Embodied foundation models are increasingly deployed by selection: a practitioner picks a public checkpoint by benchmark rank and fine-tunes it on local data. The platform is fixed before the model is chosen: its sensors, onboard compute and operating site are set by the task, and at the start there is little or no local data. We ask what such a checkpoint loses on a fixed physical platform and which part of the loss local data can buy back. Our answer is to split the gap by <em>what can repair it</em>. A sensing gap, information the sensors do not capture, cannot be closed with their data; a latency gap, output arriving after the control loop needs it, belongs to the loop, not the weights; only a distribution gap is fine-tuning’s to repair. We turn this into TRIAGE, a procedure for <em>feasibility-gated selection</em> and <em>monitored adaptation</em> in five stages: gates on the sensor contract and on end-to-end latency that no score can override, probes on ten minutes of local logs, a ranking by target-relevant score among the candidates that pass, and fine-tuning that is monitored and checked in closed loop before release. On driving benchmarks, a deadline below a leading closed-loop model’s latency makes it collide on 80 to 90% of routes, and losing field of view moves plans 2.2 to 5.7 times more than losing resolution at equal pixels (1.6 to 2.4 in manipulation) and costs more driving score in closed loop. Local frames close 75% of a stability gap but raise perturbation sensitivity at small budgets, fine-tuning removes more of a moderate crop’s cost than of a strong crop’s, and picking by score violates a gate in two of four deployment profiles. On a full-scale vehicle, the factory camera failed the sensing gate and an added camera repaired it. The latency gate, applied to the end-to-end latency measured on board, removed the two highest-scoring candidates, neither of which completed a closed-loop trip. The selected model passed closed-loop acceptance in 4 of 5 trips, and the closed-loop check withheld a fine-tuned model that had improved offline. TRIAGE lets organizations that cannot train foundation models from scratch find out, before buying data or hardware, whether a public checkpoint can run on the robot or vehicle they own, and what to fix if not.</p></div></section>
 
-    <section class="citation-section" id="citation" aria-labelledby="citation-title"><div class="container section"><div class="section-heading"><div><p class="eyebrow">05 / BUILD ON THIS WORK</p><h2 id="citation-title">Citation</h2></div><div class="citation-actions"><a class="inline-link" href="citation.bib" download>Download .bib ↓</a><button class="button copy-button" id="copy-citation" type="button">Copy BibTeX <span aria-hidden="true">⧉</span></button></div></div><pre class="citation-code"><code id="bibtex">@article{huang2026triage,
+    <section class="citation-section" id="citation" aria-labelledby="citation-title"><div class="container section"><div class="section-heading"><div><p class="eyebrow">05 / BUILD ON THIS WORK</p><h2 id="citation-title">Citation</h2></div><div class="citation-actions"><a class="inline-link" href="citation.bib" download>Download .bib ↓</a><button class="button copy-button" id="copy-citation" type="button">Copy BibTeX <span aria-hidden="true">⧉</span></button></div></div><pre class="citation-code"><code id="bibtex">@inproceedings{huang2027triage,
   title = {Triage Before Fine-Tuning: Feasibility-Gated Selection and Monitored Adaptation of Embodied Foundation Models for a Fixed Physical Platform},
   author = {Huang, Zilin and Wan, Zhengyang and Sheng, Zihao and Wang, Boyue and Yang, Ruolin and Luo, Yuhao and Chen, Sikai},
-  year = {2026},
-  journal = {arXiv preprint}
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year = {2027},
+  eprint = {2611.33772},
+  archivePrefix = {arXiv}
 }</code></pre><p id="copy-status" class="copy-status" role="status" aria-live="polite"></p></div></section>
   </main>
 
