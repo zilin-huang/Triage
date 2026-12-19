@@ -2,11 +2,13 @@
 
 **Feasibility-Gated Selection and Monitored Adaptation of Embodied Foundation Models for a Fixed Physical Platform**
 
+ICLR 2027
+
 Zilin Huang, Zhengyang Wan, Zihao Sheng, Boyue Wang, Ruolin Yang, Yuhao Luo, Sikai Chen
 
 University of Wisconsin-Madison
 
-[Project page and videos](https://zilin-huang.github.io/Triage/) | Paper (arXiv, coming soon)
+[Project page and videos](https://zilin-huang.github.io/Triage/) | [Paper (arXiv)](https://arxiv.org/abs/2611.33772)
 
 TRIAGE decides which pretrained driving or manipulation model a fixed platform can
 run before any fine-tuning is spent on it. A sensing gate checks that the platform's
@@ -97,12 +99,14 @@ python code/plot_trajectories.py
 ## Citation
 
 ```bibtex
-@article{huang2026triage,
+@inproceedings{huang2027triage,
   title = {Triage Before Fine-Tuning: Feasibility-Gated Selection and Monitored Adaptation of Embodied Foundation Models for a Fixed Physical Platform},
   author = {Huang, Zilin and Wan, Zhengyang and Sheng, Zihao and
             Wang, Boyue and Yang, Ruolin and Luo, Yuhao and Chen, Sikai},
-  year = {2026},
-  journal = {arXiv preprint}
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year = {2027},
+  eprint = {2611.33772},
+  archivePrefix = {arXiv}
 }
 ```
 
